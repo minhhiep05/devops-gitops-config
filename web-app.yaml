@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
       - name: web-app
-        image: doanhiep05/my-devops-app:10
+        image: doanhiep05/my-devops-app:11
         ports:
         - containerPort: 3000
         env:
